@@ -22,3 +22,5 @@
 .hero-shot .screen{aspect-ratio:auto;height:auto;min-height:0;background:var(--well) url("assets/hero-workspace.png") center/contain no-repeat;box-shadow:0 22px 60px rgba(0,0,0,.42)}
 
 .hero-shot .screen{aspect-ratio:16/10;height:auto;min-height:0;background-color:var(--well);background-image:url("assets/hero-workspace.png");background-position:center;background-size:contain;background-repeat:no-repeat;box-shadow:0 22px 60px rgba(0,0,0,.42)}
+
+.hero-shot .screen{box-shadow:none}
