@@ -5,7 +5,7 @@ The site uses polished aspect-ratio-locked CSS placeholders until these files ar
 | Path | Recommended size | Type and art direction |
 |---|---:|---|
 | `assets/archivalab-wordmark.svg` | Vector | Supplied SVG wordmark, unchanged in header/footer |
-| `assets/hero-workspace.webp` | 2880×1800, 16:10 @2x | Full darkroom window with restored album page, contact sheet, burst filmstrip, Sharpness Matrix, Geometry Inspector |
+| `assets/hero-workspace.png` | 2880×1800, 16:10 @2x | Full darkroom window with restored album page, contact sheet, burst filmstrip, Sharpness Matrix, Geometry Inspector |
 | `assets/spine-unwrap.webp` | 2200×1400 | Cyan border, four corner circles, spline markers on a curved bound edge |
 | `assets/split-lr.webp` | 2200×1400 | Open two-page spread with left/right overlays and amber gutter |
 | `assets/compare-before.jpg` / `assets/compare-after.jpg` | 1600×1200 each | Aligned glare-and-curl source beside restored flat output |
