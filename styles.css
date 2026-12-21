@@ -7,3 +7,6 @@
 .site-header .wordmark:after,.footer .wordmark:after{filter:brightness(0) invert(1) sepia(.08);}
 .hero{display:block;position:relative;max-width:none;width:100%;min-height:78vh;padding:clamp(100px,18vh,190px) max(24px,calc((100% - 1160px)/2)) 90px;background:linear-gradient(90deg,rgba(20,18,16,.92) 0%,rgba(20,18,16,.7) 48%,rgba(20,18,16,.3) 100%),url("assets/album-memory-hero.webp") center/cover no-repeat;}
 .hero>div{position:relative;z-index:1;max-width:700px}.hero .lede{color:#f0ebe3}.hero-shot{max-width:760px;margin:90px auto 0;transform:none;background:rgba(25,24,23,.94)}
+
+/* Move the product proof below the trust strip. */
+@media(min-width:901px){.hero-shot{margin-top:90px}}
