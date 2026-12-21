@@ -15,3 +15,6 @@
 
 /* Wide, frameless workstation image */
 .hero-shot{width:100%;max-width:1160px;padding:0;border:0;background:transparent;margin:90px auto 0}.hero-shot .screen{aspect-ratio:16/9;border:0;background:linear-gradient(180deg,transparent 55%,#1a1a1a 100%),linear-gradient(90deg,#1a1a1a 0%,transparent 14%,transparent 86%,#1a1a1a 100%),url("assets/hero-workspace.webp") center/cover no-repeat;mask-image:linear-gradient(90deg,transparent 0%,#000 9%,#000 91%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 9%,#000 91%,transparent 100%)}.hero-shot figcaption{display:none}
+
+/* Keep the workstation image crisp with a subtle shadow. */
+.hero-shot .screen{background:var(--well) url("assets/hero-workspace.webp") center/cover no-repeat;mask-image:none;-webkit-mask-image:none;box-shadow:0 22px 60px rgba(0,0,0,.42);}
