@@ -10,3 +10,5 @@
 
 /* Move the product proof below the trust strip. */
 @media(min-width:901px){.hero-shot{margin-top:90px}}
+
+.wordmark .mark{display:none}
