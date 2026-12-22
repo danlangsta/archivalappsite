@@ -1,3 +1,10 @@
-document.querySelectorAll('.compare input').forEach(i=>i.addEventListener('input',e=>{const p=e.target.value;e.target.parentElement.style.background=`linear-gradient(90deg,#746b60 ${p}%,#c79e6f ${p}%)`}));
+document.querySelectorAll('.compare input').forEach(input => {
+  const compare = input.closest('.compare');
+  const update = () => compare.style.setProperty('--split', `${input.value}%`);
+  input.addEventListener('input', update);
+  update();
+});
 
-const trust=document.querySelector(".trust"); const workstation=document.querySelector(".hero-shot"); if(trust&&workstation){trust.insertAdjacentElement("afterend",workstation);}
+const trust = document.querySelector('.trust');
+const workstation = document.querySelector('.hero-shot');
+if (trust && workstation) trust.insertAdjacentElement('afterend', workstation);

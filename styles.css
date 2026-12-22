@@ -26,3 +26,15 @@
 .hero-shot .screen{box-shadow:none}
 
 .hero-shot .screen{background-color:var(--bg)}
+
+/* Supplied workflow evidence */
+.feature-list article:nth-child(1) .placeholder,.feature-list article:nth-child(2) .placeholder,.feature-list article:nth-child(4) .placeholder{padding:0;overflow:hidden;border:1px solid var(--line);background-color:var(--well);background-position:center;background-repeat:no-repeat;background-size:contain}
+.feature-list article:nth-child(1) .placeholder{background-image:url("assets/burst-triage.png");aspect-ratio:1192/312}
+.feature-list article:nth-child(2) .placeholder{background-image:url("assets/spine-unwrap.png");aspect-ratio:1972/1036}
+.feature-list article:nth-child(4) .placeholder{background-image:url("assets/exports.png");aspect-ratio:646/1112}
+.feature-list .placeholder .diagram,.feature-list .placeholder figcaption{display:none}
+.compare{background:var(--well) url("assets/source.png") center/cover no-repeat;border:1px solid var(--line)}
+.compare::before{content:"";position:absolute;inset:0;background:url("assets/preview.png") center/cover no-repeat;clip-path:inset(0 calc(100% - var(--split, 50%)) 0 0)}
+.compare-label{position:absolute;top:14px;padding:3px 7px;background:#1a1a1acc;color:var(--paper);font:11px ui-monospace,monospace;letter-spacing:.08em}
+.source-label{left:14px}.preview-label{right:14px}.compare input{z-index:2}
+@media(max-width:600px){.feature-list article:nth-child(4) .placeholder{aspect-ratio:646/760}}
