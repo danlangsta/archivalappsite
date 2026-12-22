@@ -1,1 +1,73 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Support — Archivalab</title><link rel="stylesheet" href="styles.css"></head><body><header class="site-header"><a class="wordmark" href="index.html"><span class="mark">A</span>Archivalab</a><a class="button small" href="index.html">Back to home</a></header><main class="wrap section"><p class="kicker">Support &amp; documentation</p><h1>Start with a good burst.</h1><p class="lede">Capture 4–6 frames per page, use even light around f/4+, and leave a small margin around every edge.</p><h2>USB tether troubleshooting</h2><p>Archivalab uses passive tethering. Press the shutter on the camera. If Preview, Photos, or Image Capture has claimed the camera, quit those apps and reconnect. Canon EOS 5D Mark III is verified. Other USB PTP cameras are best-effort. Folder import always remains available.</p><h2>Contact</h2><p>Email <a href="mailto:support@archivalab.app">support@archivalab.app</a>.</p><h2 id="open-source">Open-source acknowledgements</h2><p><strong>Information draft for review.</strong> Archivalab v1.0 includes or relies on LibRaw 0.21.4 (LGPL-2.1), LLVM OpenMP, libjpeg-turbo, JasPer, Little CMS 2, and a bundled SIL OFL monospace font. Add complete license texts and the LibRaw LGPL-2.1 written source offer before publication.</p></main><footer class="footer wrap"><a class="wordmark" href="index.html"><span class="mark">A</span>Archivalab</a><small>© 2027 Daniel Langston</small></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1A1A1A">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Archivalab quick-start guide, SD card and folder import workflow, geometry tips, and support contact.">
+  <title>Support — Archivalab</title>
+  <link rel="canonical" href="https://archivalab.app/support.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Archivalab">
+  <meta property="og:title" content="Support — Archivalab">
+  <meta property="og:description" content="Quick-start guide, capture tips, system requirements, and support contact for Archivalab.">
+  <meta property="og:url" content="https://archivalab.app/support.html">
+  <meta property="og:image" content="https://archivalab.app/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Archivalab home">
+      <img src="assets/archivalab-wordmark.svg" alt="Archivalab" width="160" height="26">
+    </a>
+    <nav aria-label="Page navigation">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="open-source.html">Open-source</a>
+    </nav>
+    <a class="button small" href="index.html">Back to home</a>
+  </header>
+
+  <main id="main-content" class="wrap section legal-page">
+    <p class="kicker">Support &amp; documentation</p>
+    <h1>Start with a good burst.</h1>
+    <p class="lede">A few simple habits make handheld album and document photography dramatically easier to restore.</p>
+
+    <h2>Capture evenly</h2>
+    <p>Use soft, even light around the page and avoid overhead reflections. Keep the camera roughly parallel to the page, leave a small margin around every edge, and capture 4–6 frames per page when shooting handheld.</p>
+
+    <h2>Import from folders or SD/CF cards</h2>
+    <p>Open the Import Browser to select local folders, individual files, or a mounted SD/CF memory card. Archivalab supports RAW, JPG, HEIC, TIFF, and PNG files, filters duplicate RAW+JPEG pairs automatically, copies card files non-destructively without touching your card, and groups nearby frames into bursts with automatic blur rejection.</p>
+
+    <h2>Check geometry &amp; white balance</h2>
+    <p>Use <strong>Book Spine</strong> mode for bound volumes or <strong>Curled Print</strong> mode for loose curled photographs. Pin the four corners and click along any edge to add on-curve spline markers (Option-click or right-click to remove). Press <code>W</code> to neutralize RAW white balance on neutral paper, and press <code>B</code> to drag the before/after compare wipe.</p>
+
+    <h2>Export &amp; save your session</h2>
+    <p>Choose between <strong>Simple</strong> and <strong>Archival / FADGI</strong> file naming, then export 16-bit TIFF masters, access JPEGs, searchable PDF/A-2b books, and SHA-256 CSV manifests. Save an <code>.archivalab</code> session anytime with <code>⌘S</code> to pick up later with your page order, adjustments, and undo history intact.</p>
+
+    <h2>System requirements</h2>
+    <p>Archivalab requires an Apple Silicon Mac (M1 or newer) running macOS 15 Sequoia or later. Intel Macs, Windows, and Linux are not supported.</p>
+
+    <h2>Contact support</h2>
+    <p>Send questions, bug reports, or LibRaw source requests to <a href="mailto:support@archivalab.app">support@archivalab.app</a>. Including your macOS version, camera model, and screenshots helps us respond quickly.</p>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="wordmark" href="index.html" aria-label="Archivalab home">
+      <img src="assets/archivalab-wordmark.svg" alt="Archivalab" width="160" height="26">
+    </a>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="open-source.html">Open-source notice</a>
+    </div>
+    <small>© 2026 Daniel Langston</small>
+  </footer>
+</body>
+</html>
